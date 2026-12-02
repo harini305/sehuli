@@ -1,0 +1,11 @@
+.skill-source
+.taste-skill
+.vercel
+.next
+node_modules
+docs
+source-assets
+original-assets
+design-backups
+.env*
+*.log
